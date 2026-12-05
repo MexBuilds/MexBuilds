@@ -35,8 +35,10 @@ A Telegram bot for daily office reporting and manager review. Behind it, a parse
 </details>
 
 <details>
-<summary><b>☕ QR Café Ordering System</b>: self-ordering POS for a café in Jigjiga</summary>
+<summary><b>☕ Yusr</b>: QR ordering and POS for cafés · <i>live demo</i></summary>
 <br>
+
+**[Try the live demo →](https://menu-order-plum.vercel.app)** Order from table 3, then open the cashier screen in a second tab and watch it arrive.
 
 - Customers scan a per-table QR code, browse the menu and order from their phone
 - Barista and kitchen screens update live, with an alarm for new orders
