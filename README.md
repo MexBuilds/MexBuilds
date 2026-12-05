@@ -56,7 +56,7 @@ Tracks where each machine is and what condition it's in, with Excel import and a
 <summary><b>⏱️ Focus Bar</b>: GNOME Shell extension</summary>
 <br>
 
-Pomodoro timer, task list and focus log, right in the Linux top bar.
+Pomodoro timer, task list and focus log, right in the Linux top bar. [View repo →](https://github.com/MexBuilds/focus-bar)
 
 `JavaScript` `GNOME Shell`
 </details>
@@ -65,7 +65,7 @@ Pomodoro timer, task list and focus log, right in the Linux top bar.
 <summary><b>🛒 Ecommerce Shop</b>: Next.js storefront demo</summary>
 <br>
 
-Search, filters, infinite scroll, cart, favorites and product CRUD against a demo API. [View repo →](https://github.com/Mohammed-Mohad/ecommerce-shop)
+Search, filters, infinite scroll, cart, favorites and product CRUD against a demo API. [View repo →](https://github.com/MexBuilds/ecommerce-shop)
 
 `Next.js` `TypeScript` `Redux Toolkit` `shadcn/ui` `Zod`
 </details>
