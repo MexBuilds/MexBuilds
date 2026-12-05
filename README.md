@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal.svg" alt="Mohammed Mehad (Mex): software engineer building AI agents and automation for real businesses. Open to remote work." width="100%">
+  <img src="assets/terminal.svg" alt="Mohammed Mehad (Mex): software engineer building AI agents. Open to remote work." width="100%">
 </p>
 
 <p align="center">
@@ -8,19 +8,30 @@
   <img src="https://img.shields.io/badge/Based_in-Jigjiga,_Ethiopia-30363d?style=for-the-badge" alt="Based in Jigjiga, Ethiopia">
 </p>
 
-I take messy, manual work in small businesses and offices (WhatsApp messages, Excel sheets, paper menus) and turn it into software people actually use. Most of my recent work is private client or workplace code, so it's described here rather than linked.
+**Software engineer building AI agents.** I've shipped automation and internal tools for real businesses and offices, and now I'm building agents in public. Most of my client and workplace code is private, so it's described here rather than linked.
 
-## 🔨 Recent work
+## 🚧 Now building
+
+<details open>
+<summary><b>🤖 Customer Assistant</b>: a WhatsApp AI agent for small businesses · <i>early stage</i></summary>
+<br>
+
+The goal: an agent that answers customer questions from the business's own information, takes booking requests, and hands off to a human when it can't help, with evals that test its answers before real customers see them. I'm building it in public, so follow along on [X](https://x.com/MexBuilds).
+
+`TypeScript` `WhatsApp Cloud API` `LLMs` `evals`
+</details>
+
+## ✅ Shipped
 
 <sub>Click a project to open it.</sub>
 
-<details open>
-<summary><b>🤖 Customer Assistant</b>: a WhatsApp AI agent for small businesses</summary>
+<details>
+<summary><b>📊 Daily reporting bot</b> for a government service office · <i>in pilot</i></summary>
 <br>
 
-Answers customer questions from the business's own information, takes booking requests, and hands off to a human when it can't help. Comes with an **eval suite** that tests the agent's answers before they reach real customers.
+A Telegram bot for daily office reporting and manager review. Behind it, a parser merges the offices' Excel service reports into one clean file and flags anything that looks wrong. It finds columns by their **Amharic labels**, not by position, so it keeps working when the sheet layout changes month to month.
 
-`TypeScript` `WhatsApp Cloud API` `LLMs` `evals` · **Status:** in development
+`TypeScript` `Telegram bot` `Excel parsing` `Amharic text`
 </details>
 
 <details>
@@ -32,15 +43,6 @@ Answers customer questions from the business's own information, takes booking re
 - The owner sees sales, expenses and profit in birr
 
 `Next.js 16` `React 19` `Supabase (Postgres, Auth, Realtime)` `Tailwind v4`
-</details>
-
-<details>
-<summary><b>📊 Daily report automation</b> for a government service office</summary>
-<br>
-
-Supervisors send daily Excel service reports over WhatsApp. This merges them into one clean file and flags anything that looks wrong. It finds columns by their **Amharic labels**, not by position, so it keeps working when the sheet layout changes month to month.
-
-`TypeScript` `Excel parsing` `Amharic text`
 </details>
 
 <details>
@@ -78,14 +80,14 @@ Search, filters, infinite scroll, cart, favorites and product CRUD against a dem
 
 **AI:** LLM APIs · AI agents · evals · building with Claude Code
 
-## 📚 Now
+## 📚 Learning
 
 - Reading *AI Engineering* by Chip Huyen
-- Building the WhatsApp assistant
+- Building agents in public and writing up what I learn
 
 <details>
 <summary>🎓 Background</summary>
 <br>
 
-Software Engineering, AASTU (2025). Started as a full-stack web developer and moved into AI engineering. Big football fan ⚽
+Software Engineering, AASTU (2025). Started as a full-stack web developer and now focused on AI engineering. Big football fan ⚽
 </details>
