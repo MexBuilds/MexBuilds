@@ -1,0 +1,28 @@
+name: Update contribution vase
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # every day at 03:17 UTC (06:17 in Ethiopia)
+  workflow_dispatch:         # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  vase:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Draw the vase from the last 12 months of contributions
+        run: python3 assets/src/year.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/year-dark.svg assets/year-light.svg
+          git diff --cached --quiet || { git commit -m "Update contribution vase"; git push; }
