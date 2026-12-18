@@ -3,7 +3,7 @@
   <img src="assets/name-light.svg" width="100%" alt="Mohammed Mehad">
 </picture>
 
-Software engineer in Jigjiga, Ethiopia. I build tools that fix real problems for real businesses. Follow the build on [X](https://x.com/MexBuilds).
+Now building [somali-benchmark](https://github.com/MexBuilds/somali-benchmark): how well AI models understand Somali shop orders and reply in natural Somali.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg">
